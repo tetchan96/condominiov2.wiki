@@ -1,5 +1,3 @@
-# Cadastrar despesa (valor)
-
 ## Cenário 1 - Cadastrar uma despesa do tipo fundo de reserva
 
 **Dado que:** o usuário esteja autenticado no sistema.
