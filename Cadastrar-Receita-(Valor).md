@@ -8,5 +8,5 @@
 ## Cenário 2 - Cadastrar uma receita do tipo taxa condominial
 **Dado que:** o usuário esteja autenticado no sistema.\
 **Quando:** registrar o recebimento da taxa condominial indicando qual apartamento realizou o pagamento juntamente com a data.\
-**Então:** um registro de despesa deve ser criado do banco.\
-**E:** deve ser somado ao valor de despesas do mês da despesa.
+**Então:** um registro da receita deve ser criado do banco.\
+**E:** deve ser somado ao valor da receita do mês da despesa.
