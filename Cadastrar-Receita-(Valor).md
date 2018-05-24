@@ -10,3 +10,9 @@
 **Quando:** registrar o recebimento da taxa condominial indicando qual apartamento realizou o pagamento juntamente com a data.\
 **Então:** um registro da receita deve ser criado do banco.\
 **E:** deve ser somado ao valor da receita do mês da despesa.
+
+## Cenário 3 - Cadastrar uma receita do tipo fundo de reserva com campos vazios.
+**Dado que:** o usuário esteja autenticado no sistema.\
+**Quando:** registrar o recebimento da taxa de fundo de reserva com campos vazios.\
+**Então:** um registro da receita da taxa fundo de reserva não poderá ser criado no banco.\
+**E:** uma mensagem de alerta devera ser mostrada(campos com "*" obrigatório).
