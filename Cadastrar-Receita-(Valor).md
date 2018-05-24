@@ -16,3 +16,9 @@
 **Quando:** registrar o recebimento da taxa de fundo de reserva com campos vazios.\
 **Então:** um registro da receita da taxa fundo de reserva não poderá ser criado no banco.\
 **E:** uma mensagem de alerta devera ser mostrada(campos com "*" obrigatório).
+
+## Cenário 4 - Cadastrar uma receita do tipo taxa condominial com campos vazios.
+**Dado que:** o usuário esteja autenticado no sistema.\
+**Quando:** registrar o recebimento da taxa condominial com campos vazios.\
+**Então:** um registro da receita não poderá criado do banco.\
+**E:** uma mensagem de alerta devera ser mostrada(campos com "*" obrigatório).
